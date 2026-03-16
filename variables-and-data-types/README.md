@@ -1,3 +1,5 @@
+# Variables and Data types
+|||||
 ```python
 print("I'm Hailey") 
 print("100")
