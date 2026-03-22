@@ -1,1 +1,2 @@
-# python-notes
+# python-notes  
+python study notes and experiments
